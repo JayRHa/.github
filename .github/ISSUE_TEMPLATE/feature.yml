@@ -1,0 +1,20 @@
+name: Suggest a change
+description: Describe the task, your current workaround and how you would check the result.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For security issues, follow the [private reporting guidance](https://github.com/JayRHa/.github/blob/main/SECURITY.md).
+        Remove tokens, tenant IDs, device identifiers, names and confidential files before posting.
+  - type: textarea
+    id: details
+    attributes:
+      label: What are you trying to do?
+      description: Describe the task, your current workaround and how you would check the result.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Project version and environment
+      description: Include the commit or release and relevant runtime versions.
