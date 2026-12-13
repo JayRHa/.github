@@ -16,6 +16,14 @@
 
 Tools, examples and reference material maintained under [JayRHa](https://github.com/JayRHa).
 
+## Copilot
+
+| Repository | Purpose | Status |
+| --- | --- | --- |
+| [copilot-prompt-optimizer](https://github.com/JayRHa/copilot-prompt-optimizer) | [Compare a rewrite](https://jayrha.github.io/copilot-prompt-optimizer/) inside Copilot Chat or Cowork with an approved Microsoft Foundry model. | Community project |
+| [copilot-catalog](https://github.com/JayRHa/copilot-catalog) | [Search the catalog](https://jayrha.github.io/copilot-catalog/) for skills, plugins, agents, bots and MCP servers. | Community project |
+| [m365-agent-toolkit](https://github.com/JayRHa/m365-agent-toolkit) | Download skills and agent packages or run bots and MCP tools with fictional inputs. | Community project |
+
 ## Examples and labs
 
 | Repository | Purpose | Status |
@@ -53,7 +61,6 @@ Tools, examples and reference material maintained under [JayRHa](https://github.
 | [intune-admin-task-notifications](https://github.com/JayRHa/intune-admin-task-notifications) | Notification system for administrative tasks and alerts in endpoint management environments. | Community project |
 | [azure-ops-cli](https://github.com/JayRHa/azure-ops-cli) | Agent-friendly Azure operations evidence for resources, deployments, activity logs and health. | Community project |
 | [intune-company-portal-tray](https://github.com/JayRHa/intune-company-portal-tray) | System tray tool that extends Intune Company Portal with quick-access device management actions. | Community project |
-| [copilot-prompt-optimizer](https://github.com/JayRHa/copilot-prompt-optimizer) | Review a rewritten Copilot Chat or Cowork draft with your own Microsoft Foundry deployment before you send it. Supports Chrome and Edge. | Community project |
 | [document-manager](https://github.com/JayRHa/document-manager) | Python-based document management tool for organizing, processing, and managing files. | Community project |
 | [foundry-iq-toolkit](https://github.com/JayRHa/foundry-iq-toolkit) | CLI for Foundry IQ: create knowledge sources and knowledge bases on Azure AI Search, test agentic retrieval, and wire them into Microsoft Foundry agents via MCP. | Community project |
 | [foundry-observability-kit](https://github.com/JayRHa/foundry-observability-kit) | Tracing setup, evaluation configuration and KQL queries for Microsoft Foundry agents. | Community project |
